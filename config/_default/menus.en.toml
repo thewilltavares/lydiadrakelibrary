@@ -1,0 +1,24 @@
+# -- Main Menu --
+# The main menu is displayed in the header at the top of the page.
+# The site title/logo already links back to the homepage, so "Home"
+# is intentionally left out of this list.
+
+[[main]]
+  name = "About"
+  pageRef = "about"
+  weight = 10
+
+[[main]]
+  name = "Hours"
+  pageRef = "hours"
+  weight = 20
+
+[[main]]
+  name = "Contact"
+  pageRef = "contact"
+  weight = 30
+
+[[main]]
+  name = "Donate"
+  pageRef = "donate"
+  weight = 40

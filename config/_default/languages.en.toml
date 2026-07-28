@@ -1,0 +1,10 @@
+locale = "en-US"
+label = "English"
+direction = "ltr"
+weight = 1
+
+title = "Lydia Drake Library"
+copyright = "&copy; 2026 Lydia Drake Library. All rights reserved. [PLACEHOLDER]"
+
+[params]
+  description = "Lydia Drake Library — [PLACEHOLDER description of the library, its mission, and community it serves]."
