@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Lydia Drake Library seal">
+  <circle cx="100" cy="100" r="96" fill="none" stroke="#A9832B" stroke-width="2" />
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#A9832B" stroke-width="1" />
+  <circle cx="100" cy="100" r="84" fill="#2C4A34" />
+  <text x="100" y="112" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" fill="#F2EEE1">LDL</text>
+  <text x="100" y="140" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="10" letter-spacing="2" fill="#A9832B">EST. [PLACEHOLDER]</text>
+</svg>

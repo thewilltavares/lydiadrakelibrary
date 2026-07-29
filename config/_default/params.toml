@@ -5,11 +5,13 @@
 # Refer to the theme docs for more details about each of these parameters.
 # https://jpanther.github.io/congo/docs/configuration/#theme-parameters
 
-colorScheme = "congo"
+# "carnegie" is a custom scheme defined at assets/css/schemes/carnegie.css
+# (forest green + brass on parchment) -- see CLAUDE.md for the rationale.
+colorScheme = "carnegie"
 defaultAppearance = "light" # valid options: light or dark
-autoSwitchAppearance = true
+autoSwitchAppearance = false # fixed light appearance -- no dark/light toggle for a civic site
 
-enableSearch = true
+enableSearch = false # a 5-page site doesn't need a command-palette search modal
 enableCodeCopy = false
 enableImageLazyLoading = true
 enableImageWebp = true
@@ -19,12 +21,16 @@ fingerprintAlgorithm = "sha256"
 
 [header]
   layout = "basic" # valid options: basic, hamburger, hybrid, custom
+  # Placeholder monogram seal (source: assets/img/logo.svg, rasterized to PNG
+  # because Congo's logo partial needs image dimensions Hugo can't read from
+  # this SVG). Replace once a real logo is chosen from the WordPress backup.
+  logo = "img/logo.png"
   showTitle = true
 
 [footer]
   showCopyright = true
-  showThemeAttribution = true
-  showAppearanceSwitcher = true
+  showThemeAttribution = false
+  showAppearanceSwitcher = false
   showScrollToTop = true
 
 [homepage]

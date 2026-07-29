@@ -1,23 +1,23 @@
 ---
 title: "Lydia Drake Library"
-description: "Lydia Drake Library — [PLACEHOLDER description of the library, its mission, and community it serves]."
+description: "Lydia Drake Library — a volunteer-run library in a historic 1937 building in Pembroke, Massachusetts, with a card-catalog charm all its own."
 ---
 
 {{< lead >}}
-[PLACEHOLDER] Welcome to the Lydia Drake Library — your community space for reading, learning, and connection.
+Welcome to the Lydia Drake Library &mdash; a volunteer-run library in Pembroke, Massachusetts, with a card-catalog charm all its own.
 {{< /lead >}}
 
-**This is placeholder copy.** Replace the text on this page with real content about the library before launch.
-
-Lydia Drake Library has served the [PLACEHOLDER] community since [PLACEHOLDER YEAR]. We offer a welcoming space to borrow books, use public computers, attend programs, and connect with neighbors. Whether you're looking for your next great read, a quiet place to work, or a community event, we're glad you're here.
+Lydia Drake Library has served the Pembroke community since 1944. Ours is a volunteer-run library housed in a historic home &mdash; browse the card catalog, borrow a book, attend a program, or just find a quiet corner to read. Whether you're looking for your next great read or a place to connect with neighbors, we're glad you're here.
 
 ## What you'll find here
 
-- **[About](/about/)** — our mission, history, and staff
+- **[About](/about/)** — our history and the volunteers behind it
+- **[Programs](/programs/)** — upcoming programs and events
+- **[The Pine Room](/the-pine-room/)** — our historic room, available for rent
 - **[Hours](/hours/)** — when we're open
 - **[Contact](/contact/)** — how to reach us and where to find us
 - **[Donate](/donate/)** — support the library's work
 
 ## Get a library card
 
-[PLACEHOLDER] Library cards are free for all residents of [PLACEHOLDER SERVICE AREA]. Stop by the front desk with a valid photo ID and proof of address to sign up.
+Library cards are free for all local residents. Stop by during our [hours](/hours/), we'd love to welcome you!

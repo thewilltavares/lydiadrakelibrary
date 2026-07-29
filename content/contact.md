@@ -4,24 +4,21 @@ description: "How to reach Lydia Drake Library — address, phone, email, and di
 ---
 
 {{< lead >}}
-[PLACEHOLDER] We'd love to hear from you. Here's how to reach us.
+We'd love to hear from you. Here's how to reach us.
 {{< /lead >}}
 
-**This is placeholder copy.** Replace the contact details below with real information before launch.
+**Email and directions below are still placeholder copy.** Replace with real information before launch.
 
 ## Visit us
 
-[PLACEHOLDER]
-Lydia Drake Library
-[ADDRESS LINE 1]
-[ADDRESS LINE 2]
-[CITY, STATE ZIP]
+Lydia Drake Library<br>
+340 High St<br>
+Pembroke, MA 02359
 
 ## Get in touch
 
-- **Phone:** [PHONE]
+- **Phone:** [781-826-2559](tel:+17818262559)
 - **Email:** [EMAIL]
-- **Fax:** [PLACEHOLDER, if applicable]
 
 ## Directions & parking
 

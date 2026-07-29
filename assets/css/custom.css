@@ -1,0 +1,83 @@
+/* Carnegie Reading Room typography & chrome overrides. Loaded after the
+   theme bundle (see Congo's head.html), so plain selectors here win over
+   theme utility classes of equal specificity without needing !important. */
+
+@font-face {
+  font-family: "Libre Caslon Display";
+  src: url("/fonts/libre-caslon-display-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("/fonts/source-serif-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("/fonts/source-serif-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-display: "Libre Caslon Display", Georgia, "Times New Roman", serif;
+  --font-body: "Source Serif 4", Georgia, "Times New Roman", serif;
+}
+
+html {
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+.prose :where(h1, h2, h3) {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+/* Site wordmark in the header */
+header a[rel="me"] {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  letter-spacing: 0.01em;
+}
+
+/* Main nav: small caps with a little air, closer to building signage
+   than an app nav bar */
+header nav > ul {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+/* Flatten the "rounded SaaS card" corners theme-wide. Congo's compiled
+   Tailwind build hard-codes border-radius values per utility class rather
+   than referencing a CSS variable, so these are overridden individually.
+   rounded-full is left alone -- it's used for genuinely circular controls
+   (e.g. the scroll-to-top button), which aren't part of the "rounded card"
+   look this is meant to fix. */
+.rounded,
+.rounded-md,
+.rounded-lg,
+.rounded-b-lg {
+  border-radius: 0;
+}
+
+/* Wider content column for article pages (About, Hours, Contact, etc).
+   Congo ships a pre-built Tailwind bundle (see head.html: it loads a
+   static css/compiled/main.css rather than compiling Tailwind at Hugo
+   build time), so new utility classes referenced only in our own
+   templates -- like a wider max-w-* -- never get generated. This plain
+   CSS class is applied instead of Tailwind's max-w-prose (65ch) in our
+   layouts/single.html override. */
+.content-width {
+  max-width: 56rem; /* Tailwind's max-w-4xl, for reference */
+}

@@ -4,31 +4,21 @@ description: "Lydia Drake Library hours of operation."
 ---
 
 {{< lead >}}
-[PLACEHOLDER] Find us open the following hours. Hours may change for holidays — check back before you visit.
+We're open the hours listed below. If you're coming from outside the area, please call ahead before you visit &mdash; see below.
 {{< /lead >}}
-
-**This is placeholder copy.** Replace the schedule below with the library's real hours before launch.
 
 ## Regular hours
 
-| Day       | Hours              |
-|-----------|---------------------|
-| Monday    | [PLACEHOLDER HOURS] |
-| Tuesday   | [PLACEHOLDER HOURS] |
-| Wednesday | [PLACEHOLDER HOURS] |
-| Thursday  | [PLACEHOLDER HOURS] |
-| Friday    | [PLACEHOLDER HOURS] |
-| Saturday  | [PLACEHOLDER HOURS] |
-| Sunday    | [PLACEHOLDER — e.g. "Closed"] |
+| Day       | Hours                  |
+|-----------|-------------------------|
+| Monday    | 10:00 a.m.&ndash;12:00 p.m. |
+| Tuesday   | Closed                  |
+| Wednesday | 10:00 a.m.&ndash;12:00 p.m. |
+| Thursday  | 12:00 p.m.&ndash;2:00 p.m.  |
+| Friday    | 12:00 p.m.&ndash;2:00 p.m.  |
+| Saturday  | 9:00 a.m.&ndash;11:00 a.m.  |
+| Sunday    | Closed                  |
 
-## Holiday closures
+## Closures & changes
 
-[PLACEHOLDER] The library is closed on the following holidays:
-
-- [PLACEHOLDER HOLIDAY]
-- [PLACEHOLDER HOLIDAY]
-- [PLACEHOLDER HOLIDAY]
-
-## Special hours
-
-[PLACEHOLDER] Note any seasonal hours, early closures, or special-event hours here.
+The library closes for major holidays and inclement weather, and hours are otherwise subject to change. If you're traveling from farther away, please [call us](/contact/) first to confirm &mdash; if it works with our schedule, we're happy to open specially for you.

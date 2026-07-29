@@ -4,39 +4,35 @@ description: "Support Lydia Drake Library — ways to give."
 ---
 
 {{< lead >}}
-[PLACEHOLDER] Your support keeps our doors open, our shelves stocked, and our programs free for everyone.
+Your support helps keep our doors open, our shelves stocked, and Pembroke's history alive.
 {{< /lead >}}
-
-**This is placeholder copy.** Replace the details below with the library's real donation information before launch.
 
 ## Ways to give
 
-### Online
-
-[PLACEHOLDER] Give securely online through [PLACEHOLDER donation platform / link].
-
 ### By mail
 
-[PLACEHOLDER] Checks can be made payable to "Lydia Drake Library" and mailed to:
+Checks can be made payable to the **Town of Pembroke**, with "Lydia Drake Library" written in the memo line, and mailed to:
 
-Lydia Drake Library
-[ADDRESS LINE 1]
-[ADDRESS LINE 2]
-[CITY, STATE ZIP]
+Town Hall<br>
+Attn: Lydia Drake Library<br>
+100 Center St.<br>
+Pembroke, MA 02359
+
+Note this is the town's mailing address for donations, separate from the library's own address on our [Contact](/contact/) page.
 
 ### In person
 
-[PLACEHOLDER] Donations can also be dropped off at the front desk during regular [hours](/hours/).
+Checks can also be dropped off in person at the library during our [open hours](/hours/).
+
+## Donate items & supplies
+
+We also accept donations of items and supplies. [Contact the library](/contact/) for more information about what we're currently accepting.
 
 ## Other ways to support us
 
-- **Volunteer:** [PLACEHOLDER] Contact us at [EMAIL] to learn about volunteer opportunities.
-- **Memorial & honor gifts:** [PLACEHOLDER] Make a gift in memory or honor of someone special.
-- **Planned giving:** [PLACEHOLDER] Include the library in your estate planning.
-
-## Friends of the Library
-
-[PLACEHOLDER] Join the Friends of the Lydia Drake Library, a volunteer group that raises funds and awareness for the library. [PLACEHOLDER details on membership / meetings.]
+- **Volunteer:** Reach out via our [Contact](/contact/) page to learn about volunteer opportunities.
+- **Memorial & honor gifts:** Make a gift in memory or honor of someone special.
+- **Planned giving:** Include the library in your estate planning.
 
 ---
 

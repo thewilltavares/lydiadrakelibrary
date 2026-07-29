@@ -9,16 +9,26 @@
   weight = 10
 
 [[main]]
+  name = "Programs"
+  pageRef = "programs"
+  weight = 20
+
+[[main]]
+  name = "The Pine Room"
+  pageRef = "the-pine-room"
+  weight = 30
+
+[[main]]
   name = "Hours"
   pageRef = "hours"
-  weight = 20
+  weight = 40
 
 [[main]]
   name = "Contact"
   pageRef = "contact"
-  weight = 30
+  weight = 50
 
 [[main]]
   name = "Donate"
   pageRef = "donate"
-  weight = 40
+  weight = 60
