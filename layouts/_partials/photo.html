@@ -1,0 +1,22 @@
+{{- /*
+  A responsive photo from assets/img: WebP at several sizes, with a JPEG fallback.
+  Pass: src, alt, class, sizes (how wide it shows), first (true for the photo at the top of a page).
+*/ -}}
+{{- $img := resources.Get (printf "img/%s" .src) -}}
+{{- if not $img -}}
+  {{- errorf "Photo %q not found. It should be in assets/img, spelled exactly the same." .src -}}
+{{- else -}}
+  {{- $set := slice -}}
+  {{- range slice 480 800 1200 1800 2400 -}}
+    {{- if lt . $img.Width -}}
+      {{- $r := $img.Resize (printf "%dx webp q78" .) -}}
+      {{- $set = $set | append (printf "%s %dw" $r.RelPermalink $r.Width) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $fallback := $img -}}
+  {{- if gt $img.Width 1200 }}{{ $fallback = $img.Resize "1200x q80" }}{{ end -}}
+  <img src="{{ $fallback.RelPermalink }}"
+    {{- with $set }} srcset="{{ delimit . ", " }}" sizes="{{ $.sizes | default "100vw" }}"{{ end }} width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ .alt }}"
+    {{- with .class }} class="{{ . }}"{{ end }}
+    {{- if .first }} fetchpriority="high"{{ else }} loading="lazy" decoding="async"{{ end }}>
+{{- end -}}

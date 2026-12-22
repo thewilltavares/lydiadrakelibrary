@@ -1,0 +1,10 @@
+{{- /* A tap-to-call link. Pass a dict with "text" and "class" to turn it into a button. */ -}}
+{{- $phone := hugo.Data.library.phone -}}
+{{- $text := $phone -}}
+{{- $class := "" -}}
+{{- if reflect.IsMap . -}}
+  {{- $text = .text | default $phone -}}
+  {{- $class = .class | default "" -}}
+{{- end -}}
+<a{{ with $class }} class="{{ . }}"{{ end }} href="{{ printf "tel:+1%s" (replaceRE `[^0-9]` "" $phone) | safeURL }}">{{ $text }}</a>
+{{- /**/ -}}

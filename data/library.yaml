@@ -1,0 +1,10 @@
+# ADDRESS AND CONTACT DETAILS
+# Change these and the whole site updates.
+
+street: "340 High Street"
+town: "Pembroke, MA"
+zip: "02359"
+phone: "781-826-2559"
+
+# Leave as "" to show no email address on the site.
+email: ""

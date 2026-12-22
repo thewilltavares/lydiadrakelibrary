@@ -1,0 +1,26 @@
+{{- $title := cond .IsHome site.Title (printf "%s | %s" (.Params.menu_title | default .Title) site.Title) }}
+{{- $description := .Description | default site.Params.description }}
+{{- $css := resources.Get "css/site.css" | minify | fingerprint }}
+{{- /* RelPermalink, not Permalink: absolute http:// addresses get blocked on an https page. */}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $description }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+<link rel="preload" href="{{ "fonts/besley.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ "fonts/hanken-grotesk.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{- with resources.Get "img/house.jpg" }}
+{{- with .Fill "1200x630 top" }}
+<meta property="og:image" content="{{ .Permalink }}">
+{{- end }}
+{{- end }}
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta name="twitter:card" content="summary_large_image">
+{{- if not hugo.IsProduction }}
+<meta name="robots" content="noindex">
+{{- end }}

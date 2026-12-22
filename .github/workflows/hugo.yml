@@ -1,15 +1,16 @@
 name: Build and deploy
 on:
   push:
+    # Every branch is built as a check. Only main is published (see "deploy" below).
     branches:
-      - main
+      - "**"
   workflow_dispatch:
 permissions:
   contents: read
   pages: write
   id-token: write
 concurrency:
-  group: pages
+  group: pages-${{ github.ref }}
   cancel-in-progress: false
 defaults:
   run:
@@ -18,9 +19,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      # Congo theme requires Hugo Extended >= 0.158.0 (WebP image processing,
-      # native Tailwind CSS v4 compilation). Keep in sync with the version
-      # used for local development.
+      # Keep in sync with the version used for local development.
       HUGO_VERSION: 0.164.0
 
       # Set the build time zone
@@ -29,7 +28,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
         with:
-          submodules: recursive
           fetch-depth: 0
           lfs: false
 
@@ -66,13 +64,6 @@ jobs:
             git fetch --unshallow
           fi
 
-      - name: Initialize Git submodules
-        run: |
-          if [[ -f .gitmodules ]]; then
-            echo "Initializing Git submodules..."
-            git submodule update --init --recursive
-          fi
-
       - name: Cache restore
         id: cache-restore
         uses: actions/cache/restore@v6
@@ -82,12 +73,20 @@ jobs:
           restore-keys: hugo-
 
       - name: Build
+        env:
+          BASE_URL: ${{ steps.pages.outputs.base_url }}
+          # Previews show "[To confirm]" where details are missing. The live site hides them.
+          SITE_ENV: ${{ github.ref == 'refs/heads/main' && 'production' || 'preview' }}
         run: |
-          echo "Building the project..."
+          echo "Building the ${SITE_ENV} site..."
+          # GitHub reports an http:// address until HTTPS is enforced. Always build for https://,
+          # or browsers block the site's own styles.
           hugo build \
             --gc \
             --minify \
-            --baseURL "${{ steps.pages.outputs.base_url }}/" \
+            --panicOnWarning \
+            --environment "${SITE_ENV}" \
+            --baseURL "${BASE_URL/#http:/https:}/" \
             --cacheDir "${{ runner.temp }}/.cache/hugo"
 
       - name: Cache save
@@ -102,6 +101,7 @@ jobs:
           include-hidden-files: false
           path: ./public
   deploy:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     needs: build
     environment:

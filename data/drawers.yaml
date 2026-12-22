@@ -1,0 +1,65 @@
+# THE CARD CATALOG DRAWERS ON THE HOMEPAGE
+# Each drawer has a short label, a card title, and one or more lines of text.
+# "photo" is a file in assets/img. "alt" describes the photo for people who can't see it.
+# Keep it to six drawers: that is what the row is designed for.
+
+- id: borrowing
+  label: "Borrowing"
+  title: "Borrow a book"
+  # TO CONFIRM before launch: do people also need a library card?
+  lines:
+    - "Find it in the card catalog, or browse the shelves."
+    - "Sign your last name on the card."
+    - "Take the book home."
+  photo: "stained-glass-window.jpg"
+  alt: "Diamond-shaped stained glass window above the card catalog"
+
+- id: book-rooms
+  label: "Book rooms"
+  title: "The book rooms"
+  lines:
+    - "Shelves line every wall, over old wood floors."
+    - "Longtime favorites sit next to current bestsellers."
+  photo: "book-room.jpg"
+  alt: "A bright book room with a hanging lamp and shelves to the ceiling"
+
+- id: children
+  label: "Children"
+  title: "The children’s room"
+  lines:
+    - "Picture books, old and new."
+    - "A table with chairs that fit."
+  photo: "childrens-room.jpg"
+  alt: "The children’s room, with a pine table and blue and green chairs"
+
+- id: history
+  label: "History"
+  title: "Lydia’s house"
+  lines:
+    - "1937: Schoolteacher Lydia Drake dies and wills her house to Pembroke for a library."
+    - "1944: Volunteers fix up the building and start lending books."
+    - "2000: The town moves to close it. Volunteers win funding and reopen the doors."
+  link: "Read the whole story"
+  page: "/history"
+  photo: "house-side.jpg"
+  alt: "The side of the library, showing its diamond window"
+
+- id: volunteer
+  label: "Volunteer"
+  title: "Volunteer"
+  lines:
+    - "Everyone at the desk is a volunteer, and we always need more."
+    - "Stop in while we’re open, or give us a call."
+  call: true
+  photo: "shelves.jpg"
+  alt: "Wooden bookshelves with new books on display"
+
+- id: giving
+  label: "Giving"
+  title: "Give to the library"
+  lines:
+    - "Make checks out to the Town of Pembroke, with “Lydia Drake Library” in the memo."
+    - "Mail to Town Hall, Attn: Lydia Drake Library, 100 Center St., Pembroke, MA 02359."
+    - "Or drop one off while we’re open."
+  photo: "sign.jpg"
+  alt: "The hand-lettered Lydia Drake Library sign"

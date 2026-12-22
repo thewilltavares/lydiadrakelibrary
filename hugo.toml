@@ -1,0 +1,13 @@
+baseURL = "https://lydiadrakelibrary.org/"
+locale = "en-US"
+title = "Lydia Drake Library"
+
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "rss"]
+
+[params]
+  description = "A volunteer-run lending library in a schoolteacher's old house in Pembroke, Massachusetts. Still on the card catalog."
+
+[imaging]
+  quality = 80
+  resampleFilter = "Lanczos"

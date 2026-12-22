@@ -1,0 +1,72 @@
+{{ define "main" }}
+<section id="visit">
+  {{ partial "photo.html" (dict "src" "house.jpg" "alt" "The library: a white clapboard house with dark shutters, a small porch and a ramp" "class" "hero hero-home" "first" true) }}
+  <div class="wrap panel panel-home">
+    <div class="panel-title">
+      <h1>{{ .Title }}</h1>
+      <p class="lead">{{ .Params.intro }}</p>
+    </div>
+    <table class="hours">
+      <caption>When we’re open</caption>
+      <tbody>
+        {{- range hugo.Data.hours.open }}
+        <tr><th scope="row">{{ .days }}</th><td>{{ .time }}</td></tr>
+        {{- end }}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="catalog" class="catalog">
+  <div class="wrap catalog-head">
+    <h2>{{ .Params.drawers_title }}</h2>
+    <p>{{ .Params.drawers_text }}</p>
+  </div>
+
+  {{- /* Plain links to the cards below. drawers.js turns them into tabs; without it, everything still shows. */}}
+  <div class="cabinet">
+    <div class="drawers" data-drawers>
+      {{- range $i, $d := hugo.Data.drawers }}
+      {{- $front := resources.Get (printf "img/drawer-%d.jpg" (add (mod $i 6) 1)) }}
+      <a class="drawer" id="drawer-{{ $d.id }}" href="#{{ $d.id }}" style="background-image: url('{{ $front.RelPermalink }}')"><span>{{ $d.label }}</span></a>
+      {{- end }}
+    </div>
+  </div>
+
+  <div class="cards">
+    {{- range $i, $d := hugo.Data.drawers }}
+    <article class="card{{ if eq $i 0 }} is-open{{ end }}" id="{{ $d.id }}" data-card>
+      {{ partial "photo.html" (dict "src" $d.photo "alt" $d.alt "class" "card-photo" "sizes" "(max-width: 900px) 100vw, 850px") }}
+      <div class="card-text">
+        <h3>{{ $d.title }}</h3>
+        <ul>
+          {{- range $d.lines }}
+          <li>{{ . }}</li>
+          {{- end }}
+        </ul>
+        {{- with $d.link }}
+        <p><a href="{{ (site.GetPage $d.page).RelPermalink }}">{{ . }}</a></p>
+        {{- end }}
+        {{- if $d.call }}
+        <p>{{ partial "phone.html" (dict "text" (printf "Call %s" hugo.Data.library.phone)) }}</p>
+        {{- end }}
+      </div>
+    </article>
+    {{- end }}
+  </div>
+</section>
+
+<section class="dark">
+  {{ partial "photo.html" (dict "src" "pine-room.jpg" "alt" "The Pine Room, with pine-board walls, a wagon wheel chandelier and a long table" "class" "wide wide-home") }}
+  <div class="wrap pine-home">
+    <h2>Meet in<br>the Pine Room</h2>
+    <div>
+      <p>{{ .Params.pine_room_text }}</p>
+      <p class="actions">{{ partial "phone.html" (dict "text" "Call to ask about dates" "class" "button button-light") }} <a href="{{ (site.GetPage "/the-pine-room").RelPermalink }}">See the details</a></p>
+    </div>
+  </div>
+</section>
+
+{{- $js := resources.Get "js/drawers.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{ end }}

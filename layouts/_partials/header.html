@@ -1,0 +1,19 @@
+{{- $lib := hugo.Data.library }}
+{{- $home := "" | relURL }}
+<header class="bar">
+  {{- if .IsHome }}
+  <p class="bar-address">{{ $lib.street }}, {{ $lib.town }}. <span class="nowrap">Call {{ partial "phone.html" . }}</span></p>
+  {{- else }}
+  <a class="bar-name" href="{{ $home }}">{{ site.Title }}</a>
+  {{- end }}
+  <nav class="bar-nav" aria-label="Main">
+    <a href="{{ $home }}#visit">Hours</a>
+    <a href="{{ $home }}#catalog">Look inside</a>
+    {{- $here := . }}
+    {{- range slice "/the-pine-room" "/history" }}
+    {{- with site.GetPage . }}
+    <a href="{{ .RelPermalink }}"{{ if eq . $here }} aria-current="page"{{ end }}>{{ .Params.menu_title }}</a>
+    {{- end }}
+    {{- end }}
+  </nav>
+</header>

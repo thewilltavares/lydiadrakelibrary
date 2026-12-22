@@ -1,18 +1,33 @@
 ---
-title: "The Pine Room"
-description: "The Pine Room at Lydia Drake Library — a historic room available for rent, with roots as a cobbler's shop."
+title: "Rent the Pine Room"
+menu_title: "The Pine Room"
+description: "Rent the Pine Room at the Lydia Drake Library: pine-board walls, a wagon-wheel chandelier and room for 25 to 30 people."
+layout: pine-room
+photo: "pine-room-sign.jpg"
+alt: "Weathered wooden sign reading The Old Pine Room, hung from a leather cord on a pine wall"
+intro: "Pine-board walls, a wagon-wheel chandelier and a long table. Local civic groups meet here, and yours can too."
+
+# The rental details. Fill in the blank ones.
+# A row left as "" is hidden on the live site and marked in yellow in previews.
+details:
+  - label: "Room for"
+    value: "25 to 30 people"
+  - label: "Cost"
+    value: ""
+  - label: "Available"
+    value: ""
+  - label: "Included"
+    value: ""
+  - label: "Getting in"
+    value: ""
+
+room_photo: "pine-room.jpg"
+room_alt: "Inside the Pine Room: a long table with chairs, a wagon-wheel chandelier, curtained windows and a bookcase"
+story_title: "It started as a cobbler’s shop"
+story_photo: "pine-room-plaque.jpg"
+story_alt: "Bronze plaque: The Old Pine Room, dedicated November 15, 1961 to Mr. A. Benjamin Conant in appreciation"
 ---
 
-{{< lead >}}
-A beautiful, historic room available for rent by request &mdash; and home to several of Pembroke's civic organizations.
-{{< /lead >}}
+This was once the shop of Lydia Drake’s father. His shoetrees and form are on display in the room today.
 
-## A room with history
-
-The Pine Room was once the cobbler shop of Lydia Drake's father; his shoetrees and form are still on display in the room today. It was repaired and made useful again in 1961, when a minimal amount of money was appropriated from the town.
-
-The room's interior was later given an authentic, painstaking restoration over several months by Mr. A. Benjamin Conant Sr., who donated not only his time and skill but also the pine boards used to furnish it &mdash; the source of the room's name.
-
-## Renting the room
-
-The Pine Room is available for rent by request, and several civic organizations regularly meet here. [PLACEHOLDER] For availability, rates, and capacity, please [contact the library](/contact/).
+The room was repaired in 1961. A. Benjamin Conant Sr. spent several months restoring it, and donated his time, his skill and the pine boards.

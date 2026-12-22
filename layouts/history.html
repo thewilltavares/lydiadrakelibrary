@@ -1,0 +1,36 @@
+{{ define "main" }}
+{{ partial "photo.html" (dict "src" .Params.photo "alt" .Params.alt "class" "hero hero-history" "first" true) }}
+<div class="wrap panel">
+  <h1>{{ .Title }}</h1>
+  <p class="lead">{{ .Params.intro }}</p>
+</div>
+
+<div class="wrap events">
+  {{- range $event := .Params.events }}
+  <section class="event">
+    <p class="year">{{ .year }}</p>
+    <div class="event-body">
+      <div class="event-text">
+        <h2>{{ .title }}</h2>
+        {{ .text | $.Page.RenderString (dict "display" "block") }}
+        {{- with .link }}
+        <p><a class="strong" href="{{ (site.GetPage $event.page).RelPermalink }}">{{ . }}</a></p>
+        {{- end }}
+      </div>
+      {{- if .photo }}
+      {{ partial "photo.html" (dict "src" .photo "alt" .alt "class" "plaque" "sizes" "400px") }}
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+</div>
+
+<section class="closing">
+  {{ partial "photo.html" (dict "src" .Params.closing_photo "alt" .Params.closing_alt "class" "closing-photo" "sizes" "(max-width: 900px) 100vw, 650px") }}
+  <div class="closing-text">
+    <h2>{{ .Params.closing_title }}</h2>
+    {{ .Content }}
+    <p class="actions">{{ partial "phone.html" (dict "text" (printf "Call %s" hugo.Data.library.phone) "class" "button") }}</p>
+  </div>
+</section>
+{{ end }}

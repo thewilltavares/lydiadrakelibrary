@@ -1,0 +1,16 @@
+# OPENING HOURS
+# Change these and the whole site updates.
+# TO CONFIRM before launch: these came from the earlier draft of the site.
+
+open:
+  - days: "Mon, Wed"
+    time: "10 to noon"
+  - days: "Thu, Fri"
+    time: "Noon to 2"
+  - days: "Saturday"
+    time: "9 to 11"
+
+# A short notice shown in a yellow bar at the top of every page.
+# Leave it as "" when there is nothing to say.
+# Example: notice: "Closed Thursday, December 24 and Friday, December 25."
+notice: ""

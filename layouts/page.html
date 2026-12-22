@@ -1,0 +1,7 @@
+{{- /* Any simple new page: a title and whatever is written below the front matter. */ -}}
+{{ define "main" }}
+<article class="wrap simple">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+</article>
+{{ end }}

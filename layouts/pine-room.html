@@ -1,0 +1,35 @@
+{{ define "main" }}
+{{ partial "photo.html" (dict "src" .Params.photo "alt" .Params.alt "class" "signboard" "first" true) }}
+
+<section class="wrap rent">
+  <div>
+    <h1>{{ .Title }}</h1>
+    <p class="lead">{{ .Params.intro }}</p>
+    <p class="actions">{{ partial "phone.html" (dict "text" "Call to ask about dates" "class" "button") }}</p>
+  </div>
+  <dl class="details">
+    {{- range .Params.details }}
+    {{- /* Blank rows stay off the live site, but show in previews so nobody forgets them. */}}
+    {{- if .value }}
+    <div><dt>{{ .label }}</dt><dd>{{ .value }}</dd></div>
+    {{- else if not hugo.IsProduction }}
+    <div><dt>{{ .label }}</dt><dd><mark>[To confirm]</mark></dd></div>
+    {{- end }}
+    {{- end }}
+    <div><dt>To book</dt><dd>{{ partial "phone.html" . }}</dd></div>
+  </dl>
+</section>
+
+{{ partial "photo.html" (dict "src" .Params.room_photo "alt" .Params.room_alt "class" "wide wide-room") }}
+
+<section class="dark">
+  <div class="wrap story">
+    <div>
+      <h2>{{ .Params.story_title }}</h2>
+      {{ .Content }}
+      <p><a class="strong" href="{{ (site.GetPage "/history").RelPermalink }}">Read the library’s history</a></p>
+    </div>
+    {{ partial "photo.html" (dict "src" .Params.story_photo "alt" .Params.story_alt "class" "plaque" "sizes" "380px") }}
+  </div>
+</section>
+{{ end }}
