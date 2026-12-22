@@ -153,7 +153,7 @@ p { margin: 0 0 16px; }
 .dark :focus-visible { outline-color: #fff; }
 .pine-home { display: flex; flex-wrap: wrap; gap: 24px 72px; padding-block: clamp(36px, 5vw, 72px); }
 .pine-home h2 { flex: 1 1 360px; font-size: clamp(44px, 5.1vw, 74px); line-height: 1; }
-.pine-home .icon svg { width: 72px; height: 72px; margin-bottom: 18px; color: var(--gold); }
+.pine-home .icon svg { width: 72px; height: 72px; margin: 0 0 18px -8px; color: var(--gold); }
 .pine-home > div { flex: 1.2 1 400px; min-width: 0; max-width: 34em; }
 
 /* History */
@@ -203,6 +203,8 @@ mark { background: #fff0b3; color: inherit; }
 }
 @media (max-width: 560px) {
   .drawers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .drawer span { font-size: clamp(11px, 3.6vw, 16px); }
+  .year { flex-basis: 100%; padding-bottom: 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .drawer { transition: none; }
