@@ -27,10 +27,17 @@
       cards[n].classList.toggle("is-open", on);
     });
     if (focus) drawers[i].focus();
-    // On a phone the card sits below the cabinet, so bring it into view.
-    if (scroll && cards[i].getBoundingClientRect().top > window.innerHeight * 0.6) {
-      cards[i].scrollIntoView({ block: "start" });
-    }
+    if (scroll) reveal(cards[i]);
+  }
+
+  // If the open card is mostly off screen, scroll to it. Keep the drawers in view
+  // too when there is room (desktop); on a phone, go straight to the card.
+  function reveal(card) {
+    if (card.getBoundingClientRect().top < window.innerHeight * 0.6) return;
+    const cabinet = list.parentElement;
+    const target = cabinet.offsetHeight < window.innerHeight * 0.4 ? cabinet : card;
+    const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    target.scrollIntoView({ block: "start", behavior: still ? "auto" : "smooth" });
   }
 
   const fromAddress = () => drawers.findIndex((d) => d.hash === location.hash);
