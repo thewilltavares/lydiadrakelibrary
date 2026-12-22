@@ -1,38 +1,41 @@
 /* Lydia Drake Library
-   Red from the OPEN flag, ink close to the shutters. */
+   An old printed notice: printer's ink, rag paper, and the armchair and wallpaper
+   from the reading rooms. */
 
 @font-face {
-  font-family: "Besley";
-  src: url("../fonts/besley.woff2") format("woff2");
-  font-weight: 400 900;
+  font-family: "IM Fell DW Pica";
+  src: url("../fonts/im-fell-dw-pica.woff2") format("woff2");
+  font-weight: 400;
   font-display: swap;
 }
 @font-face {
-  font-family: "Hanken Grotesk";
-  src: url("../fonts/hanken-grotesk.woff2") format("woff2");
+  font-family: "Libre Franklin";
+  src: url("../fonts/libre-franklin.woff2") format("woff2");
   font-weight: 100 900;
   font-display: swap;
 }
 
 :root {
-  --red: #b01e28;
-  --red-dark: #7a1019;
-  --ink: #20272b;
-  --pale: #dce7ec;
-  --rule: #bcd0da;
+  --red: #7d1d2c;
+  --red-dark: #54101c;
+  --ink: #1e2b4a;
+  --paper: #f3f4f1;
+  --gold: #d8a540;
+  --pale: #dfe2e6;
+  --rule: #b6bdc8;
   --wood: #2c1708;
   --side: clamp(20px, 4vw, 64px);
-  --display: "Besley", Georgia, serif;
-  --body: "Hanken Grotesk", system-ui, sans-serif;
+  --display: "IM Fell DW Pica", Georgia, serif;
+  --body: "Libre Franklin", system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
-  background: #fff;
+  background: var(--paper);
   color: var(--ink);
-  font: 400 20px/1.6 var(--body);
+  font: 400 19px/1.6 var(--body);
 }
 img { display: block; max-width: 100%; height: auto; }
 a { color: var(--red); }
@@ -42,17 +45,18 @@ a:hover { color: var(--red-dark); }
 h1, h2, h3 {
   margin: 0;
   font-family: var(--display);
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-weight: 400;
+  letter-spacing: -0.01em;
   text-wrap: balance;
 }
-h1 { font-weight: 800; font-size: clamp(46px, 6.2vw, 88px); line-height: 0.98; letter-spacing: -0.03em; }
-h2 { font-size: clamp(38px, 4.2vw, 58px); line-height: 1.05; }
+h1 { font-size: clamp(52px, 7vw, 102px); line-height: 0.95; }
+h2 { font-size: clamp(42px, 4.7vw, 66px); line-height: 1.02; }
 p { margin: 0 0 16px; }
 
 .wrap { max-width: 1240px; margin-inline: auto; padding-inline: var(--side); }
 .lead { margin: 22px 0 0; max-width: 31em; font-size: 24px; line-height: 1.45; }
 .strong { font-weight: 700; }
+.icon, .icon svg { display: block; flex: none; }
 .nowrap { white-space: nowrap; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin: 24px 0 0; font-weight: 700; }
 .button { display: inline-block; padding: 12px 24px; background: var(--red); color: #fff; font-weight: 700; text-decoration: none; }
@@ -67,12 +71,12 @@ p { margin: 0 0 16px; }
 .bar {
   display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
   gap: 0 40px; padding: 6px clamp(20px, 4vw, 56px);
-  background: var(--red); color: #fff; font-size: 18px; font-weight: 500;
+  background: var(--ink); color: #fff; font-size: 18px; font-weight: 500;
 }
 .bar a { color: #fff; }
 .bar :focus-visible { outline-color: #fff; }
 .bar-address { margin: 0; padding: 8px 0; }
-.bar-name { padding: 8px 0; font: 700 21px/1.6 var(--display); text-decoration: none; }
+.bar-name { padding: 8px 0; font: 400 25px/1.4 var(--display); text-decoration: none; }
 .bar-nav { display: flex; flex-wrap: wrap; gap: 0 clamp(16px, 2vw, 28px); font-size: clamp(16px, 1.3vw, 18px); }
 .bar-nav a { padding: 9px 0; text-decoration: none; }
 .bar-nav a:hover, .bar-nav a[aria-current] { text-decoration: underline; text-underline-offset: 4px; }
@@ -90,14 +94,14 @@ p { margin: 0 0 16px; }
   position: relative;
   margin-top: calc(-1 * clamp(24px, 7.7vw, 110px));
   padding-block: clamp(28px, 4vw, 56px);
-  background: #fff;
+  background: var(--paper);
 }
 .panel-home { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 32px 72px; }
 .panel-title { flex: 1.5 1 480px; min-width: 0; }
 .panel-title .lead { max-width: 26em; }
 
 .hours { flex: 1 1 320px; min-width: 0; border-collapse: collapse; font-size: 21px; }
-.hours caption { padding-bottom: 8px; font: 700 26px/1.4 var(--display); text-align: left; }
+.hours caption { padding-bottom: 8px; font: 400 32px/1.3 var(--display); text-align: left; }
 .hours th, .hours td { padding: 5px 0; text-align: left; }
 .hours th { padding-right: 24px; font-weight: 400; }
 .hours td { font-weight: 700; }
@@ -130,13 +134,14 @@ p { margin: 0 0 16px; }
 .drawer[aria-selected="true"] span { background: var(--red); color: #fff; }
 
 .cards { padding: clamp(32px, 4vw, 56px) clamp(20px, 4vw, 56px) clamp(40px, 5vw, 72px); background: var(--pale); }
-.card { display: flex; flex-wrap: wrap; max-width: 1328px; margin: 0 auto; background: #fff; scroll-margin-top: 24px; }
+.card { --icon-gap: var(--paper); display: flex; flex-wrap: wrap; max-width: 1328px; margin: 0 auto; background: var(--paper); scroll-margin-top: 24px; }
 .card + .card { margin-top: 32px; }
 .has-drawers .card { margin-top: 0; }
 .has-drawers .card:not(.is-open) { display: none; }
 .card-photo { flex: 1.75 1 480px; min-width: 0; width: 100%; height: clamp(280px, 40vw, 560px); object-fit: cover; }
 .card-text { flex: 1 1 340px; min-width: 0; padding: 40px clamp(24px, 3vw, 44px); }
-.card-text h3 { padding-bottom: 18px; border-bottom: 2px solid var(--red); font-size: 38px; line-height: 1.08; }
+.card-text h3 { padding-bottom: 18px; border-bottom: 2px solid var(--red); display: flex; align-items: center; justify-content: space-between; gap: 20px; font-size: 44px; line-height: 1.02; }
+.card-text .icon svg { width: 60px; height: 60px; }
 .card-text ul { margin: 0; padding: 0; list-style: none; }
 .card-text li { padding: 14px 0; border-bottom: 1px solid var(--rule); }
 .card-text p { margin: 14px 0 0; font-weight: 700; }
@@ -147,17 +152,18 @@ p { margin: 0 0 16px; }
 .dark a:not(.button) { color: #fff; }
 .dark :focus-visible { outline-color: #fff; }
 .pine-home { display: flex; flex-wrap: wrap; gap: 24px 72px; padding-block: clamp(36px, 5vw, 72px); }
-.pine-home h2 { flex: 1 1 360px; font-size: clamp(40px, 4.6vw, 64px); line-height: 1.02; }
+.pine-home h2 { flex: 1 1 360px; font-size: clamp(44px, 5.1vw, 74px); line-height: 1; }
+.pine-home .icon svg { width: 72px; height: 72px; margin-bottom: 18px; color: var(--gold); }
 .pine-home > div { flex: 1.2 1 400px; min-width: 0; max-width: 34em; }
 
 /* History */
 .events { padding-bottom: clamp(48px, 6vw, 88px); }
 .event { display: flex; flex-wrap: wrap; gap: 8px 56px; padding: clamp(28px, 3.4vw, 48px) 0; border-top: 1px solid var(--rule); }
 .event:first-child { border-top: 2px solid var(--red); }
-.year { flex: 0 0 200px; margin: 0; color: var(--red); font: 700 56px/1 var(--display); letter-spacing: -0.02em; }
+.year { flex: 0 0 200px; margin: 0; color: var(--red); font: 400 68px/0.9 var(--display); }
 .event-body { flex: 1 1 300px; min-width: 0; display: flex; flex-wrap: wrap; gap: 28px 56px; }
 .event-text { flex: 1.3 1 300px; min-width: 0; max-width: 34em; }
-.event-text h2 { margin-bottom: 10px; font-size: 32px; line-height: 1.15; letter-spacing: -0.01em; }
+.event-text h2 { margin-bottom: 10px; font-size: 38px; line-height: 1.08; }
 .event-text > :last-child { margin-bottom: 0; }
 .plaque { flex: 1 1 260px; min-width: 0; width: 100%; max-width: 400px; aspect-ratio: 1125 / 1460; object-fit: cover; }
 
@@ -170,7 +176,7 @@ p { margin: 0 0 16px; }
 /* Pine Room */
 .rent { display: flex; flex-wrap: wrap; gap: 36px 72px; padding-block: clamp(36px, 5vw, 72px); }
 .rent > div { flex: 1.1 1 400px; min-width: 0; }
-.rent h1 { max-width: 6em; }
+.rent h1 { max-width: 5.5em; }
 .rent .lead { max-width: 24em; }
 .details { flex: 1 1 380px; min-width: 0; align-self: flex-start; margin: 0; border-top: 2px solid var(--red); }
 .details div { display: flex; flex-wrap: wrap; gap: 0 24px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
@@ -186,11 +192,11 @@ mark { background: #fff0b3; color: inherit; }
 /* Plain pages */
 .simple { max-width: 860px; padding-block: clamp(48px, 7vw, 104px); }
 .simple h1 { margin-bottom: 28px; }
-.simple h2 { margin: 40px 0 12px; font-size: 32px; }
+.simple h2 { margin: 40px 0 12px; font-size: 38px; }
 
 .footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 72px; padding-block: 40px; }
 .footer p { margin: 0; }
-.footer strong { font-family: var(--display); }
+.footer strong { font: 400 25px/1.4 var(--display); }
 
 @media (max-width: 900px) {
   .drawers { grid-template-columns: repeat(3, minmax(0, 1fr)); }

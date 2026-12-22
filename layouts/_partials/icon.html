@@ -1,0 +1,6 @@
+{{- /* An icon from assets/icons, by file name without .svg. It takes the color of the text around it. */ -}}
+{{- with resources.Get (printf "icons/%s.svg" .) -}}
+  <span class="icon">{{ .Content | safeHTML }}</span>
+{{- else -}}
+  {{- errorf "Icon %q not found. It should be in assets/icons, spelled exactly the same." . -}}
+{{- end -}}

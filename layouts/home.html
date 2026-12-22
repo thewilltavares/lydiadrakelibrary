@@ -38,7 +38,7 @@
     <article class="card{{ if eq $i 0 }} is-open{{ end }}" id="{{ $d.id }}" data-card>
       {{ partial "photo.html" (dict "src" $d.photo "alt" $d.alt "class" "card-photo" "sizes" "(max-width: 900px) 100vw, 850px") }}
       <div class="card-text">
-        <h3>{{ $d.title }}</h3>
+        <h3>{{ $d.title }}{{ with $d.icon }} {{ partial "icon.html" . }}{{ end }}</h3>
         <ul>
           {{- range $d.lines }}
           <li>{{ . }}</li>
@@ -59,7 +59,7 @@
 <section class="dark">
   {{ partial "photo.html" (dict "src" "pine-room.jpg" "alt" "The Pine Room, with pine-board walls, a wagon wheel chandelier and a long table" "class" "wide wide-home") }}
   <div class="wrap pine-home">
-    <h2>Meet in<br>the Pine Room</h2>
+    <h2>{{ partial "icon.html" "pine-room" }} Meet in<br>the Pine Room</h2>
     <div>
       <p>{{ .Params.pine_room_text }}</p>
       <p class="actions">{{ partial "phone.html" (dict "text" "Call to ask about dates" "class" "button button-light") }} <a href="{{ (site.GetPage "/the-pine-room").RelPermalink }}">See the details</a></p>

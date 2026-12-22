@@ -26,12 +26,21 @@ volunteers: keep it plain, and update it when a file moves.
 - `layouts/`: `home.html`, `history.html`, `pine-room.html`, and `page.html` for any plain page
 - `layouts/_partials/photo.html`: every photo goes through this, for sizes and WebP
 - `assets/css/site.css`, `assets/js/drawers.js`: all of the styling and script
+- `assets/icons/`: solid icons that take the surrounding text color. Set `--icon-gap` to the
+  background color so the gaps in them match
 - `assets/img/`: corrected photos. `drawer-1.jpg` to `drawer-6.jpg` are cut from a photo of
   the real card catalog, and the CSS places each label inside the brass frame. All six have
   the same framing, so a replacement must match it
 
 The drawers are plain links that `drawers.js` turns into tabs. With JavaScript off, every
 card shows.
+
+## Look
+
+"The Town Notice": navy printer's ink on rag paper, armchair red for links, buttons and
+dates, wallpaper gold as an accent and never for text. Colors are set at the top of
+`site.css`. IM Fell DW Pica is for headlines only: it has one weight and gets hard to read
+when small, so use size and not bold. Libre Franklin does everything else.
 
 ## Building
 

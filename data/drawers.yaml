@@ -1,9 +1,11 @@
 # THE CARD CATALOG DRAWERS ON THE HOMEPAGE
 # Each drawer has a short label, a card title, and one or more lines of text.
 # "photo" is a file in assets/img. "alt" describes the photo for people who can't see it.
+# "icon" is a file in assets/icons, without the .svg.
 # Keep it to six drawers: that is what the row is designed for.
 
 - id: borrowing
+  icon: "card-catalog"
   label: "Borrowing"
   title: "Borrow a book"
   # TO CONFIRM before launch: do people also need a library card?
@@ -15,6 +17,7 @@
   alt: "Diamond-shaped stained glass window above the card catalog"
 
 - id: book-rooms
+  icon: "books"
   label: "Book rooms"
   title: "The book rooms"
   lines:
@@ -24,6 +27,7 @@
   alt: "A bright book room with a hanging lamp and shelves to the ceiling"
 
 - id: children
+  icon: "storytime"
   label: "Children"
   title: "The children’s room"
   lines:
@@ -33,6 +37,7 @@
   alt: "The children’s room, with a pine table and blue and green chairs"
 
 - id: history
+  icon: "house"
   label: "History"
   title: "Lydia’s house"
   lines:
@@ -45,6 +50,7 @@
   alt: "The side of the library, showing its diamond window"
 
 - id: volunteer
+  icon: "volunteer"
   label: "Volunteer"
   title: "Volunteer"
   lines:
@@ -55,6 +61,7 @@
   alt: "Wooden bookshelves with new books on display"
 
 - id: giving
+  icon: "giving"
   label: "Giving"
   title: "Give to the library"
   lines:
