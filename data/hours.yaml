@@ -1,14 +1,17 @@
 # OPENING HOURS
 # Change these and the whole site updates.
-# TO CONFIRM before launch: these came from the earlier draft of the site.
+#
+# The hours are not decided yet, so the list is empty and the site asks people to call.
+# When they are set, replace the line "open: []" with a list like this example,
+# without the # signs. Add or remove days as needed.
+#
+# open:
+#   - days: "Mon, Wed"
+#     time: "10 to noon"
+#   - days: "Saturday"
+#     time: "9 to 11"
 
-open:
-  - days: "Mon, Wed"
-    time: "10 to noon"
-  - days: "Thu, Fri"
-    time: "Noon to 2"
-  - days: "Saturday"
-    time: "9 to 11"
+open: []
 
 # A short notice shown in a yellow bar at the top of every page.
 # Leave it as "" when there is nothing to say.

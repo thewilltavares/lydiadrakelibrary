@@ -8,11 +8,10 @@
   icon: "card-catalog"
   label: "Borrowing"
   title: "Borrow a book"
-  # TO CONFIRM before launch: do people also need a library card?
   lines:
-    - "Find it in the card catalog, or browse the shelves."
-    - "Sign your last name on the card."
-    - "Take the book home."
+    - "First time? Sign up for a free library card here at the library."
+    - "Find a book in the card catalog, or browse the shelves."
+    - "Sign your last name on the book’s card and take it home."
   photo: "stained-glass-window.jpg"
   alt: "Diamond-shaped stained glass window above the card catalog"
 

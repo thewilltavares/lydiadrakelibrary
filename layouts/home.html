@@ -6,14 +6,24 @@
       <h1>{{ .Title }}</h1>
       <p class="lead">{{ .Params.intro }}</p>
     </div>
+    {{- with hugo.Data.hours.open }}
     <table class="hours">
       <caption>When we’re open</caption>
       <tbody>
-        {{- range hugo.Data.hours.open }}
+        {{- range . }}
         <tr><th scope="row">{{ .days }}</th><td>{{ .time }}</td></tr>
         {{- end }}
       </tbody>
     </table>
+    {{- else }}
+    <div class="hours">
+      <h2>Planning a visit?</h2>
+      <p>Call {{ partial "phone.html" . }} to find out when we’re open.</p>
+      {{- if not hugo.IsProduction }}
+      <p><mark>[Hours to confirm]</mark></p>
+      {{- end }}
+    </div>
+    {{- end }}
   </div>
 </section>
 

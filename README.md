@@ -47,9 +47,9 @@ Open http://localhost:1313. Preview mode marks any missing details with "[To con
 
 ## Before launch
 
-- [ ] Confirm the opening hours in `data/hours.yaml`
+- [ ] Decide the opening hours and add them to `data/hours.yaml`. Until then the homepage asks people to call
 - [ ] Fill in the Pine Room cost, availability, what's included, and parking and access
-- [ ] Confirm how borrowing works, and whether people need a library card
+- [ ] Decide on programs. The site doesn't list any yet
 - [ ] Decide whether to list an email address
 - [ ] Have someone who knows the history read the history page
 - [ ] In the repo's Settings, under Pages, set the custom domain to `lydiadrakelibrary.org` and turn on Enforce HTTPS
