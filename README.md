@@ -35,6 +35,8 @@ It shows in a yellow bar on every page. Set it back to `notice: ""` afterward.
 
 Upload it to `assets/img`, then use its file name wherever `photo:` appears. The site makes the smaller sizes itself. Use lowercase names with hyphens, such as `front-porch.jpg`.
 
+Shoot sideways (landscape), at the largest size the camera offers, and leave some space around the subject. Drawer photos are trimmed to a 3:2 shape, and most other photos show whole.
+
 ## Running it on your own computer
 
 Install [Hugo](https://gohugo.io/installation/) (extended, version 0.164.0), then run:

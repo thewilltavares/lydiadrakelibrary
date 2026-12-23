@@ -18,6 +18,8 @@ volunteers: keep it plain, and update it when a file moves.
   outside fonts or trackers.
 - Use `.RelPermalink` for anything the page loads. An earlier version built `http://`
   addresses, and browsers blocked its stylesheet.
+- **Show photos whole.** Set them beside their text at their own shape. Full-width strips
+  were tried and removed, because they cut off the subject.
 
 ## Where things are
 
