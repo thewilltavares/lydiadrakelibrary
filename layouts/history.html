@@ -1,8 +1,10 @@
 {{ define "main" }}
-{{ partial "photo.html" (dict "src" .Params.photo "alt" .Params.alt "class" "hero hero-history" "first" true) }}
-<div class="wrap panel">
-  <h1>{{ .Title }}</h1>
-  <p class="lead">{{ .Params.intro }}</p>
+<div class="wrap opener">
+  <div class="opener-text">
+    <h1>{{ .Title }}</h1>
+    <p class="lead">{{ .Params.intro }}</p>
+  </div>
+  {{ partial "photo.html" (dict "src" .Params.photo "alt" .Params.alt "sizes" "(max-width: 860px) 100vw, 800px" "first" true) }}
 </div>
 
 <div class="wrap events">

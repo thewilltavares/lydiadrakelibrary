@@ -1,5 +1,7 @@
 {{ define "main" }}
-{{ partial "photo.html" (dict "src" .Params.photo "alt" .Params.alt "class" "signboard" "first" true) }}
+<div class="wrap signboard">
+  {{ partial "photo.html" (dict "src" .Params.photo "alt" .Params.alt "sizes" "(max-width: 1440px) 100vw, 1328px" "first" true) }}
+</div>
 
 <section class="wrap rent">
   <div>
@@ -20,9 +22,10 @@
   </dl>
 </section>
 
-{{ partial "photo.html" (dict "src" .Params.room_photo "alt" .Params.room_alt "class" "wide wide-room") }}
-
 <section class="dark">
+  <div class="wrap room">
+    {{ partial "photo.html" (dict "src" .Params.room_photo "alt" .Params.room_alt "sizes" "(max-width: 1440px) 100vw, 1328px") }}
+  </div>
   <div class="wrap story">
     <div>
       <h2>{{ .Params.story_title }}</h2>

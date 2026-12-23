@@ -24,7 +24,7 @@
   --pale: #dfe2e6;
   --rule: #b6bdc8;
   --wood: #2c1708;
-  --side: clamp(20px, 4vw, 64px);
+  --side: clamp(20px, 4vw, 56px);
   --display: "IM Fell DW Pica", Georgia, serif;
   --body: "Libre Franklin", system-ui, sans-serif;
 }
@@ -53,7 +53,7 @@ h1 { font-size: clamp(52px, 7vw, 102px); line-height: 0.95; }
 h2 { font-size: clamp(42px, 4.7vw, 66px); line-height: 1.02; }
 p { margin: 0 0 16px; }
 
-.wrap { max-width: 1240px; margin-inline: auto; padding-inline: var(--side); }
+.wrap { max-width: 1440px; margin-inline: auto; padding-inline: var(--side); }
 .lead { margin: 22px 0 0; max-width: 31em; font-size: 24px; line-height: 1.45; }
 .strong { font-weight: 700; }
 .icon, .icon svg { display: block; flex: none; }
@@ -70,7 +70,7 @@ p { margin: 0 0 16px; }
 /* Red bar */
 .bar {
   display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
-  gap: 0 40px; padding: 6px clamp(20px, 4vw, 56px);
+  gap: 0 40px; padding-block: 6px; padding-inline: max(var(--side), calc(50vw - 664px));
   background: var(--ink); color: #fff; font-size: 18px; font-weight: 500;
 }
 .bar a { color: #fff; }
@@ -81,26 +81,22 @@ p { margin: 0 0 16px; }
 .bar-nav a { padding: 9px 0; text-decoration: none; }
 .bar-nav a:hover, .bar-nav a[aria-current] { text-decoration: underline; text-underline-offset: 4px; }
 
-/* Big photos */
-.hero, .wide, .signboard { width: 100%; object-fit: cover; }
-.hero-home { height: clamp(270px, 46vw, 660px); object-position: 50% 12%; }
-.hero-history { height: clamp(260px, 42vw, 600px); object-position: 50% 62%; }
-.wide-home { height: clamp(280px, 48vw, 700px); object-position: 50% 6%; }
-.wide-room { height: clamp(260px, 56vw, 820px); object-position: 50% 30%; }
-.signboard { aspect-ratio: 2400 / 829; max-height: 520px; object-position: 50% 100%; }
-
-/* White panel that overlaps the photo above it */
-.panel {
-  position: relative;
-  margin-top: calc(-1 * clamp(24px, 7.7vw, 110px));
-  padding-block: clamp(28px, 4vw, 56px);
-  background: var(--paper);
+/* A photo beside its words. Photos keep their own shape: never stretch one across
+   the screen with a fixed height, because that cuts off what it is meant to show. */
+.opener {
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr);
+  align-items: center; gap: clamp(32px, 4vw, 64px);
+  padding-block: clamp(32px, 4vw, 56px);
 }
-.panel-home { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 32px 72px; }
-.panel-title { flex: 1.5 1 480px; min-width: 0; }
-.panel-title .lead { max-width: 26em; }
+.opener-flip { grid-template-columns: minmax(0, 8fr) minmax(0, 5fr); padding-block: clamp(40px, 5vw, 72px); }
+.opener > img { width: 100%; }
+.signboard { padding-top: clamp(24px, 3vw, 40px); }
+.signboard img { width: 100%; }
+.room { padding-top: clamp(32px, 4vw, 56px); }
+/* Always small enough to see the whole room at once */
+.room img { width: auto; max-height: 88vh; margin-inline: auto; }
 
-.hours { flex: 1 1 320px; min-width: 0; border-collapse: collapse; font-size: 21px; }
+.hours { width: 100%; max-width: 420px; margin-top: 36px; border-collapse: collapse; font-size: 21px; }
 .hours h2 { margin-bottom: 8px; font-size: 32px; line-height: 1.3; }
 .hours p { margin: 0 0 8px; }
 .hours p a { font-weight: 700; white-space: nowrap; }
@@ -141,7 +137,7 @@ p { margin: 0 0 16px; }
 .card + .card { margin-top: 32px; }
 .has-drawers .card { margin-top: 0; }
 .has-drawers .card:not(.is-open) { display: none; }
-.card-photo { flex: 1.75 1 480px; min-width: 0; width: 100%; height: clamp(280px, 40vw, 560px); object-fit: cover; }
+.card-photo { flex: 1.75 1 480px; min-width: 0; width: 100%; height: auto; aspect-ratio: 3 / 2; align-self: flex-start; object-fit: cover; }
 .card-text { flex: 1 1 340px; min-width: 0; padding: 40px clamp(24px, 3vw, 44px); }
 .card-text h3 { padding-bottom: 18px; border-bottom: 2px solid var(--red); display: flex; align-items: center; justify-content: space-between; gap: 20px; font-size: 44px; line-height: 1.02; }
 .card-text .icon svg { width: 60px; height: 60px; }
@@ -154,10 +150,8 @@ p { margin: 0 0 16px; }
 .dark { background: var(--ink); color: #fff; }
 .dark a:not(.button) { color: #fff; }
 .dark :focus-visible { outline-color: #fff; }
-.pine-home { display: flex; flex-wrap: wrap; gap: 24px 72px; padding-block: clamp(36px, 5vw, 72px); }
-.pine-home h2 { flex: 1 1 360px; font-size: clamp(44px, 5.1vw, 74px); line-height: 1; }
-.pine-home .icon svg { width: 72px; height: 72px; margin: 0 0 18px -8px; color: var(--gold); }
-.pine-home > div { flex: 1.2 1 400px; min-width: 0; max-width: 34em; }
+.opener-flip h2 { font-size: clamp(44px, 5.1vw, 74px); line-height: 1; margin-bottom: 20px; }
+.opener-flip .icon svg { width: 72px; height: 72px; margin: 0 0 18px -8px; color: var(--gold); }
 
 /* History */
 .events { padding-bottom: clamp(48px, 6vw, 88px); }
@@ -165,13 +159,14 @@ p { margin: 0 0 16px; }
 .event:first-child { border-top: 2px solid var(--red); }
 .year { flex: 0 0 200px; margin: 0; color: var(--red); font: 400 68px/0.9 var(--display); }
 .event-body { flex: 1 1 300px; min-width: 0; display: flex; flex-wrap: wrap; gap: 28px 56px; }
+.event-body { justify-content: space-between; }
 .event-text { flex: 1.3 1 300px; min-width: 0; max-width: 34em; }
 .event-text h2 { margin-bottom: 10px; font-size: 38px; line-height: 1.08; }
 .event-text > :last-child { margin-bottom: 0; }
 .plaque { flex: 1 1 260px; min-width: 0; width: 100%; max-width: 400px; aspect-ratio: 1125 / 1460; object-fit: cover; }
 
 .closing { display: flex; flex-wrap: wrap; background: var(--pale); }
-.closing-photo { flex: 1 1 340px; min-width: 0; width: 100%; height: clamp(360px, 48vw, 660px); object-fit: cover; object-position: 30% 80%; }
+.closing-photo { flex: 1 1 340px; min-width: 0; width: 100%; height: auto; aspect-ratio: 1200 / 1460; align-self: flex-start; }
 .closing-text { flex: 1.3 1 400px; min-width: 0; align-self: center; padding: clamp(36px, 5vw, 80px) clamp(20px, 5vw, 88px); }
 .closing-text h2 { margin-bottom: 16px; }
 .closing-text p { max-width: 32em; }
@@ -201,6 +196,10 @@ mark { background: #fff0b3; color: inherit; }
 .footer p { margin: 0; }
 .footer strong { font: 400 25px/1.4 var(--display); }
 
+@media (max-width: 860px) {
+  .opener, .opener-flip { grid-template-columns: minmax(0, 1fr); padding-top: 0; }
+  .opener > img { order: -1; width: 100vw; max-width: none; margin-inline: calc(-1 * var(--side)); }
+}
 @media (max-width: 900px) {
   .drawers { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
@@ -213,6 +212,6 @@ mark { background: #fff0b3; color: inherit; }
   .drawer { transition: none; }
 }
 @media print {
-  .cabinet, .bar-nav, .hero, .wide { display: none; }
+  .cabinet, .bar-nav { display: none; }
   .has-drawers .card:not(.is-open) { display: flex; }
 }

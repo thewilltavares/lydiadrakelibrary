@@ -17,6 +17,8 @@ events:
     title: "Volunteers open the library"
     text: |
       That June, a group calling itself the Lydia Drake Library Association took the building on. They fixed it up and set up the library.
+    photo: "stained-glass-window.jpg"
+    alt: "A diamond-shaped stained glass window above one of the library’s card catalogs"
 
   - year: "1961"
     title: "The Pine Room returns"

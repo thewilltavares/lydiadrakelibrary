@@ -12,8 +12,8 @@
     - "First time? Sign up for a free library card here at the library."
     - "Find a book in the card catalog, or browse the shelves."
     - "Sign your last name on the book’s card and take it home."
-  photo: "stained-glass-window.jpg"
-  alt: "Diamond-shaped stained glass window above the card catalog"
+  photo: "card-catalog.jpg"
+  alt: "The library’s wooden card catalog, with new novels displayed on top"
 
 - id: book-rooms
   icon: "books"
