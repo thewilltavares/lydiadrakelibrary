@@ -1,6 +1,6 @@
 {{- $lib := hugo.Data.library }}
 <footer class="wrap footer">
   <p><strong>{{ site.Title }}</strong><br>{{ $lib.street }}, {{ $lib.town }} {{ $lib.zip }}</p>
-  <p>Run by volunteers since 1944<br>{{ partial "phone.html" . }}
+  <p>Opened by volunteers in 1944<br>{{ partial "phone.html" . }}
     {{- with $lib.email }}<br><a href="mailto:{{ . }}">{{ . }}</a>{{ end }}</p>
 </footer>

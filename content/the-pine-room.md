@@ -28,6 +28,6 @@ story_photo: "pine-room-plaque.jpg"
 story_alt: "Bronze plaque: The Old Pine Room, dedicated November 15, 1961 to Mr. A. Benjamin Conant in appreciation"
 ---
 
-This was once the shop of Lydia Drake’s father. His shoetrees and form are on display in the room today.
+This was once the shop of Lydia Drake’s father, Augustus, a cobbler. His shoetrees and forms are still on display.
 
-The room was repaired in 1961. A. Benjamin Conant Sr. spent several months restoring it, and donated his time, his skill and the pine boards.
+A. Benjamin Conant Sr. restored the room in 1961. He worked on it from spring to fall, and gave his labor and much of the material, including the old pine boards on the walls.

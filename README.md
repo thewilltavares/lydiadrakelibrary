@@ -53,5 +53,5 @@ Open http://localhost:1313. Preview mode marks any missing details with "[To con
 - [ ] Fill in the Pine Room cost, availability, what's included, and parking and access
 - [ ] Decide on programs. The site doesn't list any yet
 - [ ] Decide whether to list an email address
-- [ ] Have someone who knows the history read the history page
+- [ ] Have someone who knows the history read the history page. It follows the Association’s written history and Dan Murphy’s booklet “Remembering Lydia Drake”
 - [ ] In the repo's Settings, under Pages, set the custom domain to `lydiadrakelibrary.org` and turn on Enforce HTTPS
